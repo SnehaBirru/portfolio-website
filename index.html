@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Portfolio</title>
+    <meta
+      name="description"
+      content="A personal portfolio website for projects, experience, and contact information."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Portfolio home">SB</a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="#work">Work</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero__content">
+          <p class="eyebrow">Portfolio Website</p>
+          <h1 id="hero-title">Hi, I’m Sneha. I build practical software with thoughtful interfaces.</h1>
+          <p class="hero__lede">
+            Replace this copy with a short summary of your focus, strongest skills, and the kind of
+            work you want people to remember.
+          </p>
+          <div class="hero__actions">
+            <a class="button button--primary" href="#projects">View projects</a>
+            <a class="button button--secondary" href="#contact">Get in touch</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="work" aria-labelledby="work-title">
+        <div class="section__header">
+          <p class="eyebrow">Experience</p>
+          <h2 id="work-title">Selected Work</h2>
+        </div>
+        <div class="timeline">
+          <article class="timeline__item">
+            <span class="timeline__date">2026</span>
+            <div>
+              <h3>Role or Focus Area</h3>
+              <p>
+                Add a concise result-focused description: what you built, who it helped, and the
+                measurable impact.
+              </p>
+            </div>
+          </article>
+          <article class="timeline__item">
+            <span class="timeline__date">2025</span>
+            <div>
+              <h3>Internship, Research, or Project</h3>
+              <p>
+                Highlight the technical stack, your contribution, and what made the work valuable.
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section section--tinted" id="projects" aria-labelledby="projects-title">
+        <div class="section__header">
+          <p class="eyebrow">Projects</p>
+          <h2 id="projects-title">Things I’ve Built</h2>
+        </div>
+        <div class="project-grid">
+          <article class="project-card">
+            <div class="project-card__media"></div>
+            <div class="project-card__body">
+              <h3>Project Name</h3>
+              <p>
+                Describe the problem, your approach, and the outcome in two tight sentences.
+              </p>
+              <a href="#" aria-label="View Project Name project">View project</a>
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-card__media project-card__media--green"></div>
+            <div class="project-card__body">
+              <h3>Project Name</h3>
+              <p>
+                Use this card for a technical project, design case study, or applied research work.
+              </p>
+              <a href="#" aria-label="View second project">View project</a>
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-card__media project-card__media--gold"></div>
+            <div class="project-card__body">
+              <h3>Project Name</h3>
+              <p>
+                Add the tools you used, what you learned, and a link to the demo or repository.
+              </p>
+              <a href="#" aria-label="View third project">View project</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section contact" id="contact" aria-labelledby="contact-title">
+        <div>
+          <p class="eyebrow">Contact</p>
+          <h2 id="contact-title">Let’s connect.</h2>
+          <p>
+            Add your preferred contact details and links to GitHub, LinkedIn, resume, or email.
+          </p>
+        </div>
+        <a class="button button--primary" href="mailto:hello@example.com">Email me</a>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span>© <span id="year"></span> Sneha Birru</span>
+      <a href="#top">Back to top</a>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
